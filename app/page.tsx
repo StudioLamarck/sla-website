@@ -187,7 +187,7 @@ const projets: ProjectItem[] = [
   },
 ]
 
-const DISCORD_URL = "https://discord.studiolamarck.fr"
+const DISCORD_URL = "https://discord.gg/38uEwpK7W5"
 
 export default function HomePage() {
   return (
